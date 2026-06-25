@@ -1,0 +1,16 @@
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\bin\Debug\netcoreapp2.1\project assignment.deps.json
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\bin\Debug\netcoreapp2.1\project assignment.runtimeconfig.json
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\bin\Debug\netcoreapp2.1\project assignment.runtimeconfig.dev.json
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\bin\Debug\netcoreapp2.1\project assignment.dll
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\bin\Debug\netcoreapp2.1\project assignment.pdb
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.csproj.AssemblyReference.cache
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.GeneratedMSBuildEditorConfig.editorconfig
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.AssemblyInfoInputs.cache
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.AssemblyInfo.cs
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.csproj.CoreCompileInputs.cache
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.RazorAssemblyInfo.cache
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.RazorAssemblyInfo.cs
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.RazorTargetAssemblyInfo.cache
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.dll
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.pdb
+E:\Desktop\Winifred Tetteh - SRI.41.008.151.23\project assignment\obj\Debug\netcoreapp2.1\project assignment.genruntimeconfig.cache
